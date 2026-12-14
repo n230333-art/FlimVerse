@@ -1,0 +1,349 @@
+/* FilmVerse - Universe Theme */
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #090A1F;
+    color: #F5F0FF;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header Section */
+header {
+    background-color: #211B45;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #F5F0FF;
+}
+
+.logo p {
+    font-size: 13px;
+    color: #B9A9D6;
+    font-weight: normal;
+}
+
+span {
+    color: #9875E8;
+}
+
+/* Navigation Bar */
+nav a {
+    color: #F5F0FF;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #43C6DB;
+}
+
+/* Home Section */
+.home {
+    background: linear-gradient(to right, #090A1F, #211B45, #493477);
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.home h1 {
+    font-size: 40px;
+    color: #F5F0FF;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 18px;
+    color: #D7B8FF;
+    margin-bottom: 25px;
+}
+
+/* Common Button */
+.btn {
+    display: inline-block;
+    background-color: #9875E8;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: #D7B8FF;
+    color: #090A1F;
+}
+
+/* Common Section Styling */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #F5F0FF;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* About Section */
+#about {
+    background-color: #211B45;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: auto;
+    color: #D7B8FF;
+}
+
+/* Movies Section */
+#movies {
+    background-color: #090A1F;
+}
+
+.description {
+    color: #B9A9D6;
+    margin-bottom: 25px;
+}
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.movie-card {
+    background-color: #211B45;
+    padding: 15px;
+    border: 1px solid #493477;
+    border-radius: 8px;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.movie-card h3 {
+    color: #43C6DB;
+    margin: 10px 0;
+}
+
+.movie-card p {
+    color: #D7B8FF;
+}
+
+.movie-card:hover {
+    border-color: #9875E8;
+}
+
+/* Watchlist Button */
+.watch-btn {
+    background-color: #493477;
+    color: white;
+    padding: 8px 12px;
+    border: 1px solid #9875E8;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.watch-btn:hover {
+    background-color: #9875E8;
+}
+
+/* Genres Section */
+#genres {
+    background-color: #211B45;
+}
+
+.genre-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.genre-btn {
+    background-color: #493477;
+    color: #F5F0FF;
+    padding: 12px 22px;
+    border: 1px solid #9875E8;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.genre-btn:hover {
+    background-color: #9875E8;
+}
+
+/* How It Works Section */
+#how {
+    background-color: #090A1F;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.step {
+    background-color: #211B45;
+    border: 1px solid #493477;
+    padding: 20px;
+    border-radius: 8px;
+    width: 220px;
+}
+
+.step h3 {
+    color: #43C6DB;
+    margin-bottom: 10px;
+}
+
+.step p {
+    color: #D7B8FF;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #211B45;
+}
+
+#contactForm {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    text-align: left;
+    color: #D7B8FF;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #493477;
+    border-radius: 5px;
+    background-color: #090A1F;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #9875E8;
+}
+
+#result {
+    color: #43C6DB;
+    margin-top: 10px;
+}
+
+/* Footer Section */
+footer {
+    background-color: #211B45;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #493477;
+}
+
+footer h2 {
+    color: #F5F0FF;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #B9A9D6;
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: #D7B8FF;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.footer-links a:hover {
+    color: #43C6DB;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .movie-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Mobile Screen */
+@media (max-width: 480px) {
+
+    .movie-container {
+        grid-template-columns: 1fr;
+    }
+
+    .home h1 {
+        font-size: 28px;
+    }
+
+    .home {
+        padding: 70px 15px;
+    }
+
+    .section h2 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .footer-links a {
+        display: inline-block;
+    }
+}
